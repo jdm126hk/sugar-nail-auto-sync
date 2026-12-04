@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-03T02:41:15.909335+00:00",
+  "generated_at": "2026-12-04T02:42:17.084322+00:00",
   "source": "seed-catalogue-2026-11-11",
   "posts": [
+    {
+      "id": "seed-DgezdKnB78h",
+      "shortcode": "DgezdKnB78h",
+      "permalink": "https://www.instagram.com/p/DgezdKnB78h/",
+      "caption": "",
+      "media_type": "IMAGE",
+      "timestamp": "2026-12-03T00:00:00+00:00",
+      "image": "https://www.instagram.com/p/DgezdKnB78h/media/?size=l",
+      "style": "淺色貓眼聖誕款，白色雪花＋金色聖誕樹、金色蝴蝶結",
+      "categories": [
+        "cat"
+      ],
+      "local_image": "assets/images/DgezdKnB78h.jpg"
+    },
     {
       "id": "seed-DgbkMr5PiRg",
       "shortcode": "DgbkMr5PiRg",
