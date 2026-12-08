@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-04T02:42:17.084322+00:00",
+  "generated_at": "2026-12-08T02:41:18.608805+00:00",
   "source": "seed-catalogue-2026-11-11",
   "posts": [
+    {
+      "id": "seed-DgpT2PijzJf",
+      "shortcode": "DgpT2PijzJf",
+      "permalink": "https://www.instagram.com/p/DgpT2PijzJf/",
+      "caption": "",
+      "media_type": "IMAGE",
+      "timestamp": "2026-12-07T00:00:00+00:00",
+      "image": "https://www.instagram.com/p/DgpT2PijzJf/media/?size=l",
+      "style": "全手繪 Hello Kitty 聖誕款，3D 薑餅人＋聖誕樹＋Hello Kitty 公仔，白色針織紋，紅綠聖誕配色",
+      "categories": [
+        "hand",
+        "3d"
+      ],
+      "local_image": "assets/images/DgpT2PijzJf.jpg"
+    },
     {
       "id": "seed-Dgjm5aChFgY",
       "shortcode": "Dgjm5aChFgY",
