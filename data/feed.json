@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-08T02:41:18.608805+00:00",
+  "generated_at": "2026-12-11T02:41:43.597143+00:00",
   "source": "seed-catalogue-2026-11-11",
   "posts": [
+    {
+      "id": "seed-DgwLsNDvdby",
+      "shortcode": "DgwLsNDvdby",
+      "permalink": "https://www.instagram.com/p/DgwLsNDvdby/",
+      "caption": "",
+      "media_type": "IMAGE",
+      "timestamp": "2026-12-09T00:00:00+00:00",
+      "image": "https://www.instagram.com/p/DgwLsNDvdby/media/?size=l",
+      "style": "全手繪 Chiikawa 聖誕款，Chiikawa＋Usagi 聖誕樹＋雪花＋紅色蝴蝶結，紅綠聖誕配色，裸粉底",
+      "categories": [
+        "hand"
+      ],
+      "local_image": "assets/images/DgwLsNDvdby.jpg"
+    },
     {
       "id": "seed-DgpT2PijzJf",
       "shortcode": "DgpT2PijzJf",
