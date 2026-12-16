@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-15T02:40:00+00:00",
+  "generated_at": "2026-12-16T02:40:00+00:00",
   "source": "seed-catalogue-2026-11-11",
   "posts": [
+    {
+      "id": "seed-Dg95_IvS754",
+      "shortcode": "Dg95_IvS754",
+      "permalink": "https://www.instagram.com/p/Dg95_IvS754/",
+      "caption": "",
+      "media_type": "IMAGE",
+      "timestamp": "2026-12-15T00:00:00+00:00",
+      "image": "https://www.instagram.com/p/Dg95_IvS754/media/?size=l",
+      "style": "啡色十字紋冬天款，啡色閃粉實色＋米色十字紋＋水鑽蝴蝶結",
+      "categories": [
+        "other"
+      ],
+      "local_image": "assets/images/Dg95_IvS754.jpg"
+    },
     {
       "id": "seed-Dg62Y10vklA",
       "shortcode": "Dg62Y10vklA",
