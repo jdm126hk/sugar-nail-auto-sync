@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-16T02:40:00+00:00",
+  "generated_at": "2026-12-18T02:40:00+00:00",
   "source": "seed-catalogue-2026-11-11",
   "posts": [
+    {
+      "id": "seed-DhC427rvIz6",
+      "shortcode": "DhC427rvIz6",
+      "permalink": "https://www.instagram.com/p/DhC427rvIz6/",
+      "caption": "",
+      "media_type": "IMAGE",
+      "timestamp": "2026-12-17T00:00:00+00:00",
+      "image": "https://www.instagram.com/p/DhC427rvIz6/media/?size=l",
+      "style": "銀白色聖誕款，雪花＋閃閃水晶球＋珍珠水鑽＋粉紅蝴蝶結，銀閃粉底",
+      "categories": [
+        "other"
+      ],
+      "local_image": "assets/images/DhC427rvIz6.jpg"
+    },
     {
       "id": "seed-Dg95_IvS754",
       "shortcode": "Dg95_IvS754",
