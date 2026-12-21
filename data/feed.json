@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-18T02:40:00+00:00",
+  "generated_at": "2026-12-21T02:40:00+00:00",
   "source": "seed-catalogue-2026-11-11",
   "posts": [
+    {
+      "id": "seed-DhKWMjtPIEv",
+      "shortcode": "DhKWMjtPIEv",
+      "permalink": "https://www.instagram.com/p/DhKWMjtPIEv/",
+      "caption": "",
+      "media_type": "IMAGE",
+      "timestamp": "2026-12-19T00:00:00+00:00",
+      "image": "https://www.instagram.com/p/DhKWMjtPIEv/media/?size=l",
+      "style": "全手繪＋3D 粉雕聖誕款，立體聖誕老人＋聖誕鹿仔，雪人＋聖誕圈＋紅色蝴蝶結＋格仔，紅綠聖誕配色",
+      "categories": [
+        "hand",
+        "3d"
+      ],
+      "local_image": "assets/images/DhKWMjtPIEv.jpg"
+    },
     {
       "id": "seed-DhC427rvIz6",
       "shortcode": "DhC427rvIz6",
