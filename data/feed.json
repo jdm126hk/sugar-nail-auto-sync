@@ -1,7 +1,21 @@
 {
-  "generated_at": "2026-12-21T02:40:00+00:00",
+  "generated_at": "2026-12-22T02:40:00+00:00",
   "source": "seed-catalogue-2026-11-11",
   "posts": [
+    {
+      "id": "seed-DhMgGhEA-Zi",
+      "shortcode": "DhMgGhEA-Zi",
+      "permalink": "https://www.instagram.com/p/DhMgGhEA-Zi/",
+      "caption": "",
+      "media_type": "IMAGE",
+      "timestamp": "2026-12-20T00:00:00+00:00",
+      "image": "https://www.instagram.com/p/DhMgGhEA-Zi/media/?size=l",
+      "style": "全手繪布甸狗聖誕款，布甸狗＋雪人＋聖誕樹＋車厘子，奶黃色＋閃粉底，紅綠聖誕配色",
+      "categories": [
+        "hand"
+      ],
+      "local_image": "assets/images/DhMgGhEA-Zi.jpg"
+    },
     {
       "id": "seed-DhKWMjtPIEv",
       "shortcode": "DhKWMjtPIEv",
