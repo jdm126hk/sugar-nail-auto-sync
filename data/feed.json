@@ -1,7 +1,80 @@
 {
-  "generated_at": "2026-12-23T02:40:00+00:00",
+  "generated_at": "2026-12-29T02:40:00+00:00",
   "source": "seed-catalogue-2026-11-11",
   "posts": [
+    {
+      "id": "seed-DhhKDA6v6RU",
+      "shortcode": "DhhKDA6v6RU",
+      "permalink": "https://www.instagram.com/p/DhhKDA6v6RU/",
+      "caption": "",
+      "media_type": "IMAGE",
+      "timestamp": "2026-12-28T00:00:00+00:00",
+      "image": "https://www.instagram.com/p/DhhKDA6v6RU/media/?size=l",
+      "style": "粉紅貓眼格仔＋金色鏡面法式邊款，白色菱格線＋金色鏡面甲尖，裸粉透底",
+      "categories": [
+        "cat",
+        "mirror"
+      ],
+      "local_image": "assets/images/DhhKDA6v6RU.jpg"
+    },
+    {
+      "id": "seed-Dhek2uNPsJj",
+      "shortcode": "Dhek2uNPsJj",
+      "permalink": "https://www.instagram.com/p/Dhek2uNPsJj/",
+      "caption": "",
+      "media_type": "IMAGE",
+      "timestamp": "2026-12-27T00:00:00+00:00",
+      "image": "https://www.instagram.com/p/Dhek2uNPsJj/media/?size=l",
+      "style": "全手繪＋3D 冷衫紋聖誕款，雪人＋薑餅人＋鹿仔＋彩色燈飾串＋白色針織紋，奶白裸粉底",
+      "categories": [
+        "hand",
+        "3d"
+      ],
+      "local_image": "assets/images/Dhek2uNPsJj.jpg"
+    },
+    {
+      "id": "seed-DhcaMarPbRL",
+      "shortcode": "DhcaMarPbRL",
+      "permalink": "https://www.instagram.com/p/DhcaMarPbRL/",
+      "caption": "",
+      "media_type": "IMAGE",
+      "timestamp": "2026-12-26T00:00:00+00:00",
+      "image": "https://www.instagram.com/p/DhcaMarPbRL/media/?size=l",
+      "style": "全手繪聖誕布甸狗款，戴聖誕帽布甸狗＋布甸狗屁屁＋雪花＋白色針織紋＋啡色冬青果，銀閃粉底",
+      "categories": [
+        "hand"
+      ],
+      "local_image": "assets/images/DhcaMarPbRL.jpg"
+    },
+    {
+      "id": "seed-DhXPwmYvVDA",
+      "shortcode": "DhXPwmYvVDA",
+      "permalink": "https://www.instagram.com/p/DhXPwmYvVDA/",
+      "caption": "",
+      "media_type": "IMAGE",
+      "timestamp": "2026-12-24T00:00:00+00:00",
+      "image": "https://www.instagram.com/p/DhXPwmYvVDA/media/?size=l",
+      "style": "全手繪＋3D 粉雕 Little Twin Stars 聖誕款，粉紅同藍色連帽公仔＋聖誕老人裝公仔，紅色雪花聖誕樹＋紅綠格仔＋白色針織紋＋金色蝴蝶結",
+      "categories": [
+        "hand",
+        "3d"
+      ],
+      "local_image": "assets/images/DhXPwmYvVDA.jpg"
+    },
+    {
+      "id": "seed-DhUVrQDvYBj",
+      "shortcode": "DhUVrQDvYBj",
+      "permalink": "https://www.instagram.com/p/DhUVrQDvYBj/",
+      "caption": "",
+      "media_type": "IMAGE",
+      "timestamp": "2026-12-23T00:00:00+00:00",
+      "image": "https://www.instagram.com/p/DhUVrQDvYBj/media/?size=l",
+      "style": "全手繪 Mofusand 聖誕款，戴聖誕帽貓貓＋白色雛菊＋紅果綠葉＋金色蝴蝶結，閃粉透底",
+      "categories": [
+        "hand"
+      ],
+      "local_image": "assets/images/DhUVrQDvYBj.jpg"
+    },
     {
       "id": "seed-DhPb3xpvoRL",
       "shortcode": "DhPb3xpvoRL",
